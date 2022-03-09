@@ -1,12 +1,10 @@
 #include <Arduino.h>
 int pH_Value;
 float Voltage;
-
 void setup()
 {
   Serial.begin(9600);
 }
-
 void loop()
 {
   pH_Value = analogRead(A0);
