@@ -8,7 +8,7 @@ void setup()
 void loop()
 {
   pH_Value = analogRead(A0);
-  Voltage = pH_Value * (5 / 1023.0);
+  Voltage = pH_Value * (5 / 1023.0)-0.1;
   Serial.println(Voltage);
   delay(500);
 }
